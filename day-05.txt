@@ -1,0 +1,178 @@
+Python 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+
+=========== RESTART: C:/Users/DELL/Desktop/python practice/sample.py ===========
+10
+a=10
+b=20
+a,b=b,a
+print(a)
+20
+print(b)
+10
+a=90
+b=80
+t=temp
+Traceback (most recent call last):
+  File "<pyshell#7>", line 1, in <module>
+    t=temp
+NameError: name 'temp' is not defined
+a=10
+b=20
+temp=a
+a=b
+b=temp
+print(a)
+20
+print(b)
+10
+print(temp)
+10
+a='codegnan'
+print(a)
+codegnan
+b="codegnan"
+print(b)
+codegnan
+print(type(b))
+<class 'str'>
+print(b[0])
+c
+print(b[-6)
+      
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+print([-6])
+[-6]
+print(b[-6])
+d
+a=true
+Traceback (most recent call last):
+  File "<pyshell#25>", line 1, in <module>
+    a=true
+NameError: name 'true' is not defined. Did you mean: 'True'?
+a=TRUE
+Traceback (most recent call last):
+  File "<pyshell#26>", line 1, in <module>
+    a=TRUE
+NameError: name 'TRUE' is not defined. Did you mean: 'True'?
+a='TRUE'
+print(type(a))
+<class 'str'>
+a=10
+print(type(a))
+<class 'int'>
+b=7.6
+print(type(b))
+<class 'float'>
+b=3+5j
+print(Type(b))
+Traceback (most recent call last):
+  File "<pyshell#34>", line 1, in <module>
+    print(Type(b))
+NameError: name 'Type' is not defined. Did you mean: 'type'?
+print(type(b))
+<class 'complex'>
+print(b.real)
+3.0
+print(b.imginary)
+Traceback (most recent call last):
+  File "<pyshell#37>", line 1, in <module>
+    print(b.imginary)
+AttributeError: 'complex' object has no attribute 'imginary'
+print(b.imag)
+5.0
+a=[10,20,30]
+print(a)
+[10, 20, 30]
+b=[10,20,30,20,10]
+print(b)
+[10, 20, 30, 20, 10]
+print(b[4])
+10
+print(b[-2])
+20
+a=[10,"pravallika",20.5]
+print(b[-3])
+30
+print(a[-3])
+10
+print(type(a))
+<class 'list'>
+a=(10,20,30)
+print(type(a))
+<class 'tuple'>
+c=(10)
+print(type(c))
+<class 'int'>
+d=(20,)
+print(type(d))
+<class 'tuple'>
+d=(20.00)
+print(type(d))
+<class 'float'>
+e=20.0,
+print(type(e))
+<class 'tuple'>
+e=20.00,2,
+print(type(e))
+<class 'tuple'>
+p={'name':'akash','age':20}
+print(type(p))
+<class 'dict'>
+print(p('name'))
+Traceback (most recent call last):
+  File "<pyshell#63>", line 1, in <module>
+    print(p('name'))
+TypeError: 'dict' object is not callable
+print(p['name'])
+akash
+print(p[age])
+Traceback (most recent call last):
+  File "<pyshell#65>", line 1, in <module>
+    print(p[age])
+NameError: name 'age' is not defined
+print(p[age])
+Traceback (most recent call last):
+  File "<pyshell#66>", line 1, in <module>
+    print(p[age])
+NameError: name 'age' is not defined
+print(p['age'])
+20
+>>> print(p['name'])== "hemasri"
+akash
+False
+>>> p['name']='hema'
+>>> print(p)
+{'name': 'hema', 'age': 20}
+>>> a={10,20,30,20}
+>>> print(a)
+{10, 20, 30}
+>>> a={10,20,30,40,40}
+>>> print(a)
+{40, 10, 20, 30}
+>>> a=none
+Traceback (most recent call last):
+  File "<pyshell#75>", line 1, in <module>
+    a=none
+NameError: name 'none' is not defined. Did you mean: 'None'?
+>>> a=None
+>>> print(type(a))
+<class 'NoneType'>
+>>> c={}
+>>> print(type(C))
+Traceback (most recent call last):
+  File "<pyshell#79>", line 1, in <module>
+    print(type(C))
+NameError: name 'C' is not defined. Did you mean: 'c'?
+>>> print(type(c))
+<class 'dict'>
+>>> p=set{}
+SyntaxError: invalid syntax
+>>> p=set[]
+SyntaxError: invalid syntax
+>>> [=set()
+...  
+SyntaxError: invalid syntax
+>>> p=set()
+>>> print(type(p))
+<class 'set'>
