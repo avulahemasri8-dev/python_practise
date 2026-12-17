@@ -1,0 +1,153 @@
+Python 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+first_name=
+SyntaxError: invalid syntax
+
+'
+first_name="avula"
+second_name="hema"
+print(first_name + " "+last_name)
+Traceback (most recent call last):
+  File "<pyshell#4>", line 1, in <module>
+    print(first_name + " "+last_name)
+NameError: name 'last_name' is not defined. Did you mean: 'first_name'?
+print(first_name + " "+second_name)
+avula hema
+print("akash "* 3)
+akash akash akash 
+print("akash\n "* 3)
+akash
+ akash
+ akash
+ 
+print(" akash\n "* 3)
+ akash
+  akash
+  akash
+ 
+print("akash\n"* 3)
+akash
+akash
+akash
+
+text="python"
+print(sorted(text))
+['h', 'n', 'o', 'p', 't', 'y']
+pint(sorted(text,reverse=True))
+Traceback (most recent call last):
+  File "<pyshell#12>", line 1, in <module>
+    pint(sorted(text,reverse=True))
+NameError: name 'pint' is not defined. Did you mean: 'print'?
+print(sorted(text,reverse=True))
+['y', 't', 'p', 'o', 'n', 'h']
+print(ord('A'))
+65
+print(chr(65))
+A
+print
+<built-in function print>
+print("Καλημέρα".casefold())
+καλημέρα
+a="python"
+print("python".center(12, "*"))
+***python***
+print("pyt".ljust(3, "-"))
+pyt
+print("pyt".ljust(10, "-"))
+pyt-------
+print("pyt".rjust(12, "-"))
+---------pyt
+print("42".zfill(5))
+00042
+print("hello".find('l'))
+2
+text="hello"
+print(text[0:2])
+he
+print(text[2:])
+llo
+print(text[:2])
+he
+print("hello".rfind(l))
+Traceback (most recent call last):
+  File "<pyshell#29>", line 1, in <module>
+    print("hello".rfind(l))
+NameError: name 'l' is not defined
+print("hello".rfind('l'))
+3
+print("hello".rfind('o'))
+4
+print("hello".index('e'))
+1
+print("hello".index('o'))
+4
+print("hello".index('p'))
+Traceback (most recent call last):
+  File "<pyshell#34>", line 1, in <module>
+    print("hello".index('p'))
+ValueError: substring not found
+print("hello".find('p'))
+-1
+# # # find() searches from left to right and returns the lowest index of a sub string(first occurance) . rfind() searches from right to left and returns (last occurance) of a substring # # #
+print("python".startswith("p"))
+True
+print("hello".endswith("on"))
+False
+print("hello".index('p'))
+Traceback (most recent call last):
+  File "<pyshell#39>", line 1, in <module>
+    print("hello".index('p'))
+ValueError: substring not found
+print("hello".rfind('l'))
+3
+print("hello".rindex('l'))
+3
+# # # splitting methods # # #
+# # # split() # # #
+text = "python is easy"
+result = text.split()
+print(result)
+['python', 'is', 'easy']
+# # # split(seperator) # # #
+text = "apple,banana,mango"
+result=split(",")
+Traceback (most recent call last):
+  File "<pyshell#49>", line 1, in <module>
+    result=split(",")
+NameError: name 'split' is not defined
+>>> result=text.split(",")
+>>> print(result)
+['apple', 'banana', 'mango']
+>>> # rsplit
+>>> text = "apple banana mango"
+>>> result=text.rsplit(" ", 1)
+>>> print(result)
+['apple banana', 'mango']
+>>> # splitlines
+>>> text = "hello\nworld\npython"
+>>> result=text.splitlines()
+>>> print(result)
+['hello', 'world', 'python']
+>>> # joining methods
+>>> # join()
+>>> words=["python", "is", "easy"]
+>>> result=" ".join(words)
+>>> print(result)
+python is easy
+>>> # the space " " joins elements together
+>>> # joining using comma
+>>> words=["python", "is", "easy"]
+>>> result = " , ".join(words)
+>>> print(result)
+python , is , easy
+>>> # here "," joins all eliments together
+>>> # joining using huphen
+>>> words =["2026", "12", "17"]
+>>> result= " - ".join(words)
+>>> print(results)
+Traceback (most recent call last):
+  File "<pyshell#74>", line 1, in <module>
+    print(results)
+NameError: name 'results' is not defined. Did you mean: 'result'?
+>>> print(result)
+2026 - 12 - 17
